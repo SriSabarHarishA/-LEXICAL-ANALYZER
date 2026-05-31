@@ -1,2 +1,26 @@
-# -LEXICAL-ANALYZER
-Developed a Lexical Analyzer in C that reads a source code file and identifies tokens such as keywords, identifiers, numbers, operators, and special symbols.  It demonstrates the lexical analysis phase of a compiler using file handling, string processing, and character classification techniques, helping to understand compiler design fundamentals.
+# Lexical Analyzer in C
+
+## Description
+This project implements a simple lexical analyzer for C language.
+
+## Features
+- Detect Keywords
+- Detect Identifiers
+- Detect Numbers
+- Detect Operators
+- Detect Special Symbols
+
+## Files
+- main.c
+- lexer.c
+- lexer.h
+- keywords.h
+- input.c
+
+## Compile
+
+gcc main.c lexer.c -o lexer
+
+## Run
+
+./lexer
